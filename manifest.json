@@ -1,0 +1,8 @@
+{
+  "name": "backRoom Studio \u2014 AlongWithYou",
+  "short_name": "Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0907",
+  "theme_color": "#0f2e1f"
+}
