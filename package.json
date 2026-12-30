@@ -1,6 +1,11 @@
 {
-  "name": "backroom-studio",
-  "version": "1.0.0",
+  "name": "studio",
+  "version": "3.1.0",
   "private": true,
-  "description": "backRoom Studio (studio.alongwithyou.app) \u2014 Mature Creator Desk & Multiplayer QR Cartoon Studio"
+  "type": "module",
+  "description": "backRoom Studio (studio.alongwithyou.app) \u2014 Mature Creator Desk & Multiplayer QR Cartoon Studio",
+  "scripts": {
+    "postinstall": "node -e \"import('fs').then(f=>f.writeFileSync('.assetsignore','_worker.js\\n_worker 2.js\\nworker.js\\nworker 2.js\\nwrangler.jsonc\\nwrangler 2.jsonc\\npackage.json\\npackage 2.json\\n.assetsignore\\n.git\\n*.zip\\n'))\"",
+    "build": "node -e \"import('fs').then(f=>f.writeFileSync('.assetsignore','_worker.js\\n_worker 2.js\\nworker.js\\nworker 2.js\\nwrangler.jsonc\\nwrangler 2.jsonc\\npackage.json\\npackage 2.json\\n.assetsignore\\n.git\\n*.zip\\n'))\""
+  }
 }
